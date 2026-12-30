@@ -1,0 +1,217 @@
+(footprint "NTC_Disc_D10mm_T4.5mm_P5.1mm_Vishay_SL10"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Vishay/Ametherm SL105R004 inrush NTC, disc D 10 mm max, T 4.5 mm max, lead spacing 5.1 mm, lead 0.5 mm")
+	(tags "varistor SIOV")
+	(property "Reference" "REF**"
+		(at 2.5 4.3 0)
+		(layer "F.SilkS")
+		(uuid "d62cae91-4eb5-4ec7-bbbe-14e13e36a026")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NTC_Disc_D10mm_T4.5mm_P5.1mm_Vishay_SL10"
+		(at 2.5 -2.2 0)
+		(layer "F.Fab")
+		(uuid "bd9c5789-2c60-4a53-b761-a7ed683c4a57")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "09b50519-37ee-4f8c-9e21-30902abdc4ea")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d54a3f81-a879-483c-a0bb-36f2c4e1af8b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2 -1.2)
+		(end -2 3.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b28da2cd-1cbd-4119-aded-55e760817d52")
+	)
+	(fp_line
+		(start -2 -1.2)
+		(end 7 -1.2)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0c90be5c-3c12-4d68-a096-280a603fe60e")
+	)
+	(fp_line
+		(start -2 3.3)
+		(end 7 3.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c378acda-8abc-42eb-a6f9-496cf466769b")
+	)
+	(fp_line
+		(start 7 -1.2)
+		(end 7 3.3)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "954a542e-359b-4a74-9c21-0c0f6b4bbf47")
+	)
+	(fp_line
+		(start -2.25 -1.45)
+		(end -2.25 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8c893289-eb36-49f4-ac16-f13a7e94590d")
+	)
+	(fp_line
+		(start -2.25 -1.45)
+		(end 7.25 -1.45)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "52b15741-5fed-4faf-a07d-31802a8b579e")
+	)
+	(fp_line
+		(start -2.25 3.55)
+		(end 7.25 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b4fe8471-6082-415f-b46e-86e703f22772")
+	)
+	(fp_line
+		(start 7.25 -1.45)
+		(end 7.25 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "097d0341-fc79-40f0-b7ee-eb62b020401f")
+	)
+	(fp_line
+		(start -2 -1.2)
+		(end -2 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9f8f1b52-e775-4e8e-973e-cad68c176c4e")
+	)
+	(fp_line
+		(start -2 -1.2)
+		(end 7 -1.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "def0f4e9-8639-48df-a491-f5b82e3ac1dc")
+	)
+	(fp_line
+		(start -2 3.3)
+		(end 7 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ef8cd75c-34d8-4db0-861a-921e859fa7c1")
+	)
+	(fp_line
+		(start 7 -1.2)
+		(end 7 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c7814bec-e4c8-49d9-a5e8-155875a4fffc")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.5 1.05 0)
+		(layer "F.Fab")
+		(uuid "4e4ad6c8-bea5-404b-9868-bbe8f142f865")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 2 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "93b17e0d-f36c-43ad-863d-64cdf04980eb")
+	)
+	(pad "2" thru_hole circle
+		(at 4.702108 1.974885)
+		(size 2 2)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "55375d00-479d-40f9-9c73-b7f4f5e72e32")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Varistor.3dshapes/RV_Disc_D9mm_W4.5mm_P5mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

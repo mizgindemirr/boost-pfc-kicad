@@ -1,0 +1,13 @@
+(version 1)
+# The pin pitch of the LT3010 (MSOP-8, 0.65 mm) and the ADP3654 (SOIC-8 with exposed pad) does not allow the
+# 0.6 mm (Power) and 0.3 mm (Drive) net-class clearances between the pins of the same IC: 0.2 mm applies there.
+(rule "U1 own pins"
+  (constraint clearance (min 0.2mm))
+  (condition "A.memberOfFootprint('U1') && B.memberOfFootprint('U1')"))
+(rule "U2 own pins"
+  (constraint clearance (min 0.2mm))
+  (condition "A.memberOfFootprint('U2') && B.memberOfFootprint('U2')"))
+# the LT3010 input fan-out (net VIN_LDO, Power class) next to the unconnected pins 6 and 7 of U2
+(rule "U2 input fan-out"
+  (constraint clearance (min 0.2mm))
+  (condition "A.NetName == '/VIN_LDO' && B.memberOfFootprint('U2') && B.NetName != 'GND'"))

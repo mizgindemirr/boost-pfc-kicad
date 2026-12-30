@@ -1,0 +1,55 @@
+﻿References;Qty;Value;Footprint;Manufacturer;MPN;Note
+J1;1;AC in, 2x 4 mm FCR7350 R/B;Banana_2x_Cliff_FCR7350_S16N-PC;Cliff Electronic;FCR7350R + FCR7350B;"4 mm shrouded safety sockets, PCB mount (2 pcs: red L, black N); order 1 red + 1 black"
+F1;1;T1.6A 0215001.6;Fuseholder_Cylinder-5x20mm_Schurter_FPG4_Vertical_Closed;Schurter;3101.0045;"FPG4 fuse holder, fingergrip cap; fuse: Littelfuse 0215001.6 T1.6A 5x20 (as TP report)"
+NTC1;1;SL10 5R004;NTC_Disc_D10mm_T4.5mm_P5.1mm_Vishay_SL10;Vishay / Ametherm;SL105R004;inrush NTC 5 ohm, 4 A, D 10 mm
+D1 D2 D3 D4 DB;5;MBRS1100;D_SMB_Handsoldering;onsemi;MBRS1100T3G;Schottky 100 V 1 A, SMB
+CHF;1;0.47u 100V MKP2;C_Rect_L7.2mm_W8.5mm_P5.00mm_FKP2_FKP2_MKS2_MKP2;WIMA;MKP2D034701M00KSSD;0.47 uF 100 V MKP, 5 mm pitch
+RSH;1;0.1 1% WSL2512;R_2512_6332Metric_Pad1.40x3.35mm_HandSolder;Vishay Dale;WSL2512R1000FEA;0.1 ohm 1 % 1 W
+L1;1;1m 2300LL-102-V;L_Toroid_Vertical_D32.5mm_W16.5mm_P13.2mm_Bourns_2300LL;Bourns;2300LL-102-V-RC;1 mH 3.5 A toroid, vertical
+Q1;1;IPP180N10N3G;TO-220-3_Vertical;Infineon;IPP180N10N3 G;100 V 18 mOhm, TO-220
+DPC;1;MUR460;D_DO-201AD_P15.24mm_Horizontal;onsemi;MUR460RLG;600 V 4 A ultrafast, DO-201AD
+CO;1;680u 100V UHE;CP_Radial_D18.0mm_P7.50mm;Nichicon;UHE2A681MHD;680 uF 100 V, 18 x 35.5 mm
+CSN;1;1u/100V;C_1210_3225Metric_Pad1.33x2.70mm_HandSolder;TDK;C3225X7R2A105K200AA;1 uF 100 V X7R 1210
+J2;1;Load 180R 40W;TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal;Phoenix Contact;1715734;MKDS 1,5/2-5,08 terminal block (load)
+U4;1;ADA4807-1;SOT-23-6_Handsoldering;Analog Devices;ADA4807-1ARJZ-R7;op-amp, SOT-23-6
+RIN ROCP RT1;3;1k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RF;1;11k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+DCL;1;BAT54;SOT-23_Handsoldering;onsemi;BAT54LT1G;Schottky clamp, SOT-23 (single)
+RC;1;910;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RFLT;1;100;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+CFLT C3;2;10n;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+C4 C5 C7 C8 C6 C9;6;100n;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+R2A;1;160k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+R2B RR1 RU2 RV1 RGS RPD;6;10k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+C2;1;1n;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+R3A;1;220k 0.1%;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+R3B RH1;2;10k 0.1%;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+COCP;1;100p;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+RR2;1;20k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+U5;1;LT1711;MSOP-8_3x3mm_P0.65mm;Analog Devices;LT1711CMS8#PBF;comparator, MSOP-8
+U7;1;74HC74;SOIC-14_3.9x8.7mm_P1.27mm;Texas Instruments;SN74HC74DR;dual D flip-flop, SOIC-14
+U8;1;74HC11;SOIC-14_3.9x8.7mm_P1.27mm;Texas Instruments;SN74HC11DR;triple 3-input AND, SOIC-14
+U6 U9;2;LT1716;SOT-23-5_HandSoldering;Analog Devices;LT1716CS5#TRMPBF;comparator, SOT-23-5
+RH2;1;80.6k 0.1%;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RHF;1;150k 0.1%;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RU1;1;39k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RUF;1;220k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RV2;1;17.8k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+U1;1;ADP3654;SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm_ThermalVias_Drill0.3_Feed0.8;Analog Devices;ADP3654ARDZ;gate driver, SOIC-8 EP
+RG;1;10;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+CD1 CLDO C3I;3;1u 25V;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+CD2;1;10u 25V;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+U2;1;LT3010;MSOP-8-1EP_3x3mm_P0.65mm_EP1.68x1.88mm_ThermalVias_Drill0.3_Feed0.8;Analog Devices;LT3010EMS8E#PBF;80 V LDO, MSOP-8 EP
+RLDO;1;470 1W;R_2512_6332Metric_Pad1.40x3.35mm_HandSolder;generic;;thick film 2512, 1 W, 1 % (e.g. Vishay CRCW2512 or Yageo RC2512)
+RA1;1;845k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+RA2 RT2 RT3;3;100k;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+CIN;1;1u 100V;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+U3;1;LT1761ES5-3.3;TSOT-23-5_HandSoldering;Analog Devices;LT1761ES5-3.3#TRMPBF;3.3 V LDO 100 mA, TSOT-23-5
+C3O;1;2.2u 16V;C_1206_3216Metric_Pad1.33x1.80mm_HandSolder;generic;;MLCC 1206, X7R (X5R for 10 uF), rated voltage as in the value
+J3;1;To Nucleo (ADC, PWM);PinHeader_1x06_P2.54mm_Vertical;generic;1x06 pin header 2.54 mm;to the NUCLEO-G474RE
+RPWM;1;330;R_1206_3216Metric_Pad1.30x1.75mm_HandSolder;generic;;thick film 1206, 1 %, 0.25 W (0.1 % parts: thin film 1206)
+TP1 TP2 TP3 TP4 TP5 TP6 TP7 TP8;8;test point pair;TestPoint_2x_Keystone_5005_5006_P10.16mm;Keystone;5005 + 5006;"compact test loops: red signal + black GND (2 per test point); order 2 x 8 loops"
+H1 H2 H3 H4 H5;5;M3;MountingHole_3.2mm_M3;generic;M3 screw, nylon spacer;mounting on the insulating base
+H6;1;M3;MountingHole_3.2mm_M3_Head5.5;generic;M3 screw, nylon spacer;mounting on the insulating base
+(off board);1;180 ohm >= 40 W;aluminium housed;;;load resistor, decision pending (Note-4)
+(off board);1;T1.6A 5x20;fuse;Littelfuse;0215001.6;fuse for F1 (spare recommended)
